@@ -1,5 +1,7 @@
 # Excel-VBA-Automated-Invoice-Generation-System
+
 **Project Overview**
+
 The Excel VBA Automated Invoice Generation System is a business automation project developed using Microsoft Excel, Advanced Excel, VBA and Macros.
 
 The main objective of this project is to simplify billing operations by automating invoice generation, customer management, product management, invoice calculations, PDF export, printing and sales record management.
